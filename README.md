@@ -1,41 +1,40 @@
 # Hi, I'm Navneet Tyagi 👋
 
-### Software Engineering | Product Development | Python | Backend Engineering | Generative AI
+### Manager – Product Development | Software Engineering | Technical Leadership | Python | Backend Engineering
 
-**15+ years of experience in software engineering and product development.**
+**15+ years of experience in Software Engineering and Product Development.**
 
-I am a software engineering professional with experience in application development, product enhancement, technical problem-solving, production support, and software delivery.
+I am a software engineering professional with extensive experience in application development, product engineering, backend systems, technical problem-solving, and end-to-end software delivery.
 
-I combine my professional engineering experience with continuous hands-on learning in Python, backend development, Generative AI, and Large Language Models (LLMs).
+Currently working in product development, I focus on translating business requirements into reliable software solutions, guiding engineering delivery, improving application quality, and supporting teams through the development lifecycle.
 
-My focus is on building maintainable applications, writing quality code, solving practical problems, and developing software that delivers business value.
+My professional experience is complemented by hands-on development in Python, database engineering, and an ongoing learning journey in Generative AI and LLM-based applications.
 
 ---
 
 ## 🚀 Professional Experience & Engineering Focus
 
-My professional experience includes:
+- Product development and software engineering leadership.
+- Technical planning, requirements analysis, and solution design.
+- Engineering delivery from development through testing and production.
+- Backend application development and system enhancement.
+- Team collaboration, technical guidance, and delivery coordination.
+- Database design, SQL development, and query optimization.
+- Production troubleshooting, maintainability, and continuous improvement.
 
-- Software engineering and product development.
-- Backend application development and enhancement.
-- Technical troubleshooting and production support.
-- Requirements analysis, development, testing, and release coordination.
-- Database development and SQL query optimization.
-- Cross-functional collaboration and engineering delivery.
-- Code quality, maintainability, and continuous improvement.
-
-## 💻 Current Technical Focus
+## 💻 Technical Skills
 
 | Area | Technologies & Concepts |
 |---|---|
-| Programming | Python, PHP, Perl, JavaScript |
+| Programming Languages | Python, PHP, Perl, JavaScript |
+| Backend Development | Django, REST APIs, application development |
+| Databases | MySQL, SQL Server, SQL, database design |
 | Python Engineering | OOP, Decorators, Generators, Iterators, Context Managers |
-| Backend Development | Django, REST APIs, MySQL |
-| Databases | MySQL, SQL, Data Handling |
-| Frontend | HTML, CSS, jQuery, Vue.js |
-| Development Tools | Linux, Git, GitHub, Jira |
-| Generative AI | LLMs, Prompt Engineering, Embeddings, RAG |
-| AI Engineering | AI Agents, Tool Calling, AI-powered Applications |
+| Frontend Development | HTML, CSS, jQuery, Vue.js |
+| Development & Delivery | Linux, Git, GitHub, Jira |
+| Testing & Quality | Unit Testing, Debugging, Code Quality |
+| Generative AI | LLM Fundamentals, Prompt Engineering, Embeddings, RAG |
+| AI Application Development | AI Agents, Tool Calling, AI-powered Applications |
 
 ## ⭐ Featured Projects
 
@@ -43,67 +42,53 @@ My professional experience includes:
 
 [**Repository: python-advanced-learning**](https://github.com/tyagibijnor/python-advanced-learning)
 
-A practical Python engineering repository focused on advanced programming concepts and software development practices.
+A practical Python engineering repository covering advanced programming concepts and software development practices.
 
 **Highlights:**
 - Advanced Python programming and OOP.
 - Decorators, closures, iterators, and generators.
-- Context managers and logging.
-- Exception handling and input validation.
+- Context managers, logging, and exception handling.
+- Input validation and clean coding practices.
 - Python and MySQL integration.
 - CRUD operations and database connectivity.
-- Unit testing and code quality.
-- Technical documentation and practical examples.
+- Unit testing and technical documentation.
 
-**Focus:** Building reliable, maintainable, and testable Python applications.
+### 2. MySQL Engineering Lab
 
-### 2. Python Learning Lab
+[**Repository: mysql-engineering-lab**](https://github.com/tyagibijnor/mysql-engineering-lab)
+
+A practical database engineering repository focused on MySQL development and SQL concepts.
+
+**Highlights:**
+- Database design and relational concepts.
+- SQL queries, joins, and constraints.
+- Indexing and query optimization.
+- Stored procedures, functions, and triggers.
+- Transactions and practical database exercises.
+
+### 3. Python Learning Lab
 
 [**Repository: python-learning-lab**](https://github.com/tyagibijnor/python-learning-lab)
 
-Hands-on Python programming and data-related exercises.
+Hands-on Python programming and practical exercises covering programming fundamentals, data handling, APIs, and application development.
 
-**Highlights:**
-- Python fundamentals.
-- Data structures and programming exercises.
-- Data preprocessing.
-- Exploratory Data Analysis (EDA).
+### 4. Python & Data Analysis Foundations
 
-### 3. Generative AI Python Projects
+[**Repository: Gen-Ai**](https://github.com/tyagibijnor/Gen-Ai)
 
-[**Repository: generative-ai-python-projects**](https://github.com/tyagibijnor/generative-ai-python-projects)
+A collection of Python and data analysis exercises covering programming practice, Pandas, and foundational data exploration.
 
-A growing collection of Python and Generative AI experiments.
-
-**Focus areas:**
-- Python-based AI applications.
-- Generative AI experimentation.
-- LLM application development.
-- Practical AI engineering concepts.
-
-### 4. Student Portal
-
-[**Repository: student-portal**](https://github.com/tyagibijnor/student-portal)
-
-A Python application demonstrating student record management and grade-average calculations.
-
-### 5. Python Mini Games
-
-[**Repository: python-mini-game**](https://github.com/tyagibijnor/python-mini-game)
-
-Python game-development experiments, including terminal-based games and Pygame projects.
-
-### 6. Vue Frontend Practice
+### 5. Vue Frontend Practice
 
 [**Repository: vue-frontend-practice**](https://github.com/tyagibijnor/vue-frontend-practice)
 
-Frontend development experiments using Vue.js, JavaScript, and CSS.
+Frontend development practice using Vue.js, JavaScript, and CSS.
 
-### 7. CodeIgniter Library Management System
+### 6. CodeIgniter Library Management System
 
 [**Repository: codeigniter-library-management-system**](https://github.com/tyagibijnor/codeigniter-library-management-system)
 
-An earlier PHP and CodeIgniter management-system project demonstrating web application development.
+A PHP and CodeIgniter web application project demonstrating practical web application development.
 
 ---
 
@@ -121,19 +106,19 @@ An earlier PHP and CodeIgniter management-system project demonstrating web appli
 
 ## 🧠 Continuous Learning & Development
 
-I believe in continuous learning and practical implementation.
+I believe in continuous learning backed by practical implementation.
 
-My current technical growth areas include:
+My current areas of technical development include:
 
 1. Advanced Python engineering.
 2. Backend development and API design.
-3. Database integration and application architecture.
-4. Generative AI and LLM fundamentals.
+3. Database engineering and application architecture.
+4. Generative AI and Large Language Models (LLMs).
 5. Retrieval-Augmented Generation (RAG).
 6. AI Agents and tool calling.
 7. Building and evaluating practical AI applications.
 
-My approach is simple:
+My approach:
 
 **Learn → Build → Test → Review → Document → Improve**
 
@@ -143,7 +128,7 @@ My AI engineering work is an active learning and development journey, building o
 
 ## 🤝 Let's Connect
 
-I'm always interested in connecting with software engineers, Python developers, AI enthusiasts, and technology professionals.
+I'm always interested in connecting with engineering leaders, software developers, Python practitioners, and technology professionals.
 
 - **GitHub:** [@tyagibijnor](https://github.com/tyagibijnor)
 - **LinkedIn:** [Navneet Tyagi](https://www.linkedin.com/in/navneet-tyagi-9597155a/)
